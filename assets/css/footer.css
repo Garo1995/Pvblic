@@ -1,0 +1,126 @@
+.footer__fon{
+    background: #F5F3F4;
+}
+.footer__main{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 70px 77px 70px 0;
+}
+.footer__menu:nth-child(2){
+    margin-left: -68px;
+}
+.footer__menu strong{
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 19px;
+    color: #2E302C;
+}
+.footer__menu ul{
+    margin-top: 30px;
+}
+.footer__menu ul li{
+    margin-top: 10px;
+    display: flex;
+    align-items: center;
+    transition: 0.3s;
+}
+.footer__menu ul li img{
+    margin-left: 7px;
+}
+.footer__menu ul li a{
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 24px;
+    color: #000000;
+    transition: 0.3s;
+    display: flex;
+}
+.footer__menu ul li a:hover{
+    color: #B26F5C;
+}
+.footer__menu ul li:hover a{
+    color: #B26F5C;
+
+}
+.footer__phone{
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 25px;
+    color: #2E302C;
+    transition: 0.3s;
+}
+.footer__phone:hover{
+    color: #B26F5C;
+}
+.footer__cont p{
+    margin: 30px 0;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 17px;
+    color: #6A6A6A;
+}
+.we-use-cookies{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 20px 0;
+    background: #ffffff;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 997;
+    width: 100%;
+}
+.we-use-cookies p{
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 32px;
+    color: #2E302C;
+    margin-right: 22px;
+}
+.we-use-cookies a{
+    width: 120px;
+    height: 40px;
+}
+@media (max-width: 1200px){
+    .we-use-cookies {
+        padding: 20px 0;
+    }
+    .footer__main {
+        padding: 70px 0 70px;
+    }
+    .footer__menu:nth-child(2) {
+        margin-left: 0;
+    }
+}
+@media (max-width: 991px){
+    .footer__main {
+        align-items: flex-start;
+        justify-content: flex-start;
+        padding: 50px 0;
+        flex-wrap: wrap;
+    }
+    .footer__menu{
+        margin-right: 60px;
+        margin-bottom: 30px;
+    }
+}
+@media (max-width: 575px){
+    .footer__main{
+        flex-direction: column;
+    }
+    .footer__menu{
+        margin-right: 0;
+    }
+    .footer__cont p {
+        margin: 15px 0;
+    }
+    .footer__menu ul {
+        margin-top: 20px;
+    }
+    .footer__menu ul li a {
+        line-height: 20px;
+    }
+}

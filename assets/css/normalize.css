@@ -1,0 +1,281 @@
+@import "../font/font.css";
+html,
+body,
+div,
+span,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+iframe,
+ol,
+ul,
+li,
+form,
+label,
+i,
+footer,
+header,
+menu,
+nav,
+a,
+table,
+thead,
+tbody,
+tfoot,
+tr,
+th,
+td,
+video,
+canvas,
+section,
+applet,
+object,
+blockquote,
+pre,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+ins,
+kbd,
+hgroup,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+dl,
+dt,
+dd,
+fieldset,
+legend,
+article,
+aside,
+details,
+embed,
+figure,
+figcaption,
+output,
+section,
+summary,
+time,
+mark,
+audio,
+center,
+ruby {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    vertical-align: baseline;
+}
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+    display: block;
+    position: relative;
+}
+ol,
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+* {
+    outline: none !important;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+}
+a {
+    display: inline-block;
+    text-decoration: none;
+}
+button {
+    cursor: pointer;
+}
+input,
+button,
+select {
+    display: inline-block;
+    padding: 0;
+    border: 0;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+input[type=number] {
+    -moz-appearance: textfield;
+}
+img {
+    max-width: 100%;
+}
+body {
+    font-family: 'Cera Pro';
+    margin: 0 auto;
+    padding: 0;
+    max-width: 1920px;
+    width: 100%;
+}
+body::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+    background: #F5F3F1;
+}
+body::-webkit-scrollbar-thumb {
+    background: #D9D9D9;
+    width: 0;
+    cursor: pointer;
+}
+.container {
+    max-width: 1480px;
+    width: 100%;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+h1{
+    font-weight: 500;
+    font-size: 30px;
+    line-height: 45px;
+    color: #2E302C;
+}
+h2{
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 26px;
+    color: #2E302C;
+}
+h3{
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 30px;
+    color: #2E302C;
+}
+p{
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 27px;
+    color: #2E302C;
+}
+.href__liner{
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 16px;
+    text-decoration-line: underline;
+    color: #7C7144;
+    transition: 0.3s;
+}
+.href__liner:hover{
+    text-decoration-line: unset;
+}
+.button{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: max-content;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.42, 0, 0.58, 1);
+    padding: 10px 30px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    color: #2E302C;
+    border: 1px solid #E6E6E6;
+}
+.button:before{
+    content: '';
+    display: block;
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 0;
+    z-index: -1;
+    transition: all 0.4s cubic-bezier(0.42, 0, 0.58, 1);
+    background: #000000;
+}
+.button:hover:before {
+    left: 0%;
+    right: auto;
+    width: 100%;
+}
+.button:hover{
+    color: #ffffff;
+    border: 1px solid transparent;
+}
+
+.btn{
+    width: 166px;
+    height: 50px;
+    background: #2E302C;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    color: #FFFFFF;
+    transition: 0.3s;
+}
+.btn:hover{
+    background: #000000;
+}
+@media (max-width: 1300px){
+    .container {
+        padding: 0 50px;
+    }
+}
+@media (max-width: 1169px){
+    .container {
+        padding: 0 20px;
+    }
+}
+@media (max-width: 768px){
+    h1 {
+        font-size: 24px;
+        line-height: 36px;
+    }
+    h2{
+        font-size: 22px;
+    }
+    h3{
+        font-size: 18px;
+        line-height: 26px;
+    }
+}
+@media (max-width: 480px){
+    .container {
+        padding: 0 15px;
+    }
+}

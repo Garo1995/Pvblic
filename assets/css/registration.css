@@ -1,0 +1,167 @@
+.registration__main{
+    margin: 70px 0;
+    display: flex;
+    align-items: flex-start;
+}
+.registration__left{
+    max-width: 440px;
+    width: 100%;
+}
+.registration__inp{
+    margin-bottom: 35px;
+    max-width: 440px;
+    width: 100%;
+}
+.registration__inp p{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    color: #595B56;
+    margin-left: 20px;
+}
+.registration__inp label{
+    display: flex;
+    width: 100%;
+    margin-top: 7px;
+}
+.registration__inp label input{
+    padding: 5px 10px 5px 20px;
+    width: 100%;
+    height: 44px;
+    border: 1px solid #E6E6E6;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 18px;
+    color: #595B56;
+}
+.registration__inp label input::placeholder{
+    color: #B8B7B4;
+}
+.registration__text{
+    display: flex;
+}
+.registration__gender{
+    margin-bottom: 40px;
+}
+.registration__gender p{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    color: #595B56;
+    margin-left: 20px;
+}
+.registration__text span{
+    display: block;
+    margin-left: 5px;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    color: #B8B7B4;
+    text-transform: uppercase;
+}
+.reg-gender__flex{
+    display: flex;
+    align-items: center;
+    margin-top: 8px;
+}
+.reg-gender__flex .radio-all {
+    width: auto;
+    margin-right: 20px;
+}
+.registration__checked img{
+    margin-top: 29px;
+}
+.reg__check .checkcontainer a{
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 16px;
+    text-align: right;
+    text-decoration-line: underline;
+    color: #7C7144;
+}
+.reg__check .checkcontainer a:hover{
+    text-decoration-line: unset;
+}
+.reg__check .checkcontainer {
+    padding-left: 24px;
+    font-size: 12px;
+}
+.reg__check .checkmark {
+    width: 14px;
+    height: 14px;
+    border-radius: 0;
+}
+.reg__check .checkcontainer .checkmark:after {
+    border: solid #B6B6B6;
+    border-width: 0 1px 1px 0;
+    top: 0;
+    left: 4px;
+}
+.reg__check .checkcontainer input:checked ~ .checkmark {
+    background: #ffffff;
+    border: 1px solid #B6B6B6;
+}
+.registration__benefits{
+    max-width: 500px;
+    width: 100%;
+    margin-left: 90px;
+}
+.registration__benefits strong{
+    font-weight: 500;
+    font-size: 24px;
+    line-height: 36px;
+    color: #2E302C;
+
+}
+.registration__benefits p{
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 21px;
+    color: #595B56;
+    margin-top: 4px;
+    margin-bottom: 30px;
+}
+.registration__benefits .btn-cart {
+    max-width: 100%;
+}
+
+@media (max-width: 991px){
+    .registration__main {
+        margin: 50px 0 0;
+        flex-direction: column;
+    }
+    .registration__benefits {
+        max-width: 500px;
+        margin-left: 0;
+        margin-top: 30px;
+        margin-bottom: 40px;
+    }
+
+}
+@media (max-width: 570px){
+    .registration__inp {
+        margin-bottom: 20px;
+    }
+    .registration__inp p {
+        margin-left: 0;
+    }
+    .registration__text {
+        flex-wrap: wrap;
+    }
+    .registration__text span {
+        margin-left: 0;
+    }
+    .registration__gender p {
+        margin-left: 0;
+    }
+    .registration__gender {
+        margin-bottom: 25px;
+    }
+    .registration__benefits strong {
+        font-size: 20px;
+        line-height: 32px;
+    }
+    .registration__benefits p {
+        margin-bottom: 20px;
+    }
+}
